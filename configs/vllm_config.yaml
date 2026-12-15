@@ -1,0 +1,9 @@
+serving:
+  model_path: "models/llama3_8b_awq"
+  served_model_name: "llama3-8b-sql-awq"
+  quantization: "awq"
+  dtype: "half"
+  max_model_len: 4096
+  gpu_memory_utilization: 0.90
+  host: "0.0.0.0"
+  port: 8000

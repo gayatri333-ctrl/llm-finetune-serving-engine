@@ -1,0 +1,10 @@
+local_env/
+train_env/
+serve_env/
+__pycache__/
+*.pyc
+.env
+models/
+data/raw/
+*.json
+!configs/*.json

@@ -1,0 +1,19 @@
+services:
+  vllm-server:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: llama3-awq-vllm
+    runtime: nvidia
+    ipc: host
+    ports:
+      - "8000:8000"
+    volumes:
+      - ../models/llama3_8b_awq:/models/llama3_8b_awq:ro
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

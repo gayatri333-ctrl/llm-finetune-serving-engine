@@ -1,0 +1,10 @@
+quantization:
+  merged_model_dir: "models/merged_fp16"
+  quant_output_dir: "models/llama3_8b_awq"
+  calib_data_path: "data/calibration/calib_samples.jsonl"
+  w_bit: 4
+  q_group_size: 128
+  zero_point: true
+  version: "GEMM"
+  max_calib_samples: 128
+  max_calib_seq_len: 512

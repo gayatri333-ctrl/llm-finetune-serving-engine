@@ -1,0 +1,15 @@
+torch>=2.5.0
+transformers>=4.48.0
+datasets>=3.0.0
+peft>=0.14.0
+trl>=0.13.0
+bitsandbytes>=0.45.0
+accelerate>=1.2.0
+autoawq>=0.2.7
+vllm>=0.7.0
+pyyaml
+huggingface_hub
+requests
+aiohttp
+tqdm
+python-dotenv
